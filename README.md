@@ -8,7 +8,7 @@
 
 We are forming our first Android testing groups. Bring an app you are building or help another developer reproduce a problem on a real device.
 
-1. [Join TestaOrbit](mailto:info@melhor.ia.br?subject=TestaOrbit%20EN). Use the Google account you use on Google Play.
+1. [Join TestaOrbit](https://groups.google.com/g/testaorbit). Use the Google account you use on Google Play.
 2. Get the app’s opt-in link from its developer. Joining a group alone does not enroll you in a test.
 3. Try the requested flow. Send the developer the Android version, steps, expected result and what actually happened. Remove personal data from screenshots.
 
@@ -18,7 +18,7 @@ We are forming our first Android testing groups. Bring an app you are building o
 
 Estamos formando os primeiros grupos de testes Android. Participe com seu app ou ajude outro desenvolvedor a reproduzir um problema em um aparelho real.
 
-1. [Entre no TestaOrbit](mailto:info@melhor.ia.br?subject=TestaOrbit%20PT). Use a mesma conta do Google Play.
+1. [Entre no TestaOrbit](https://groups.google.com/g/testaorbit). Use a mesma conta do Google Play.
 2. Peça o link de adesão ao desenvolvedor e aceite o teste de cada app.
 3. Envie em privado a versão do Android, os passos, o resultado esperado e o que aconteceu. Oculte dados pessoais nas capturas.
 
@@ -28,7 +28,7 @@ Estamos formando os primeiros grupos de testes Android. Participe com seu app ou
 
 Estamos formando los primeros grupos de pruebas Android. Trae tu app o ayuda a otro desarrollador a reproducir un problema en un dispositivo real.
 
-1. [Únete a TestaOrbit](mailto:info@melhor.ia.br?subject=TestaOrbit%20ES). Usa la misma cuenta de Google Play.
+1. [Únete a TestaOrbit](https://groups.google.com/g/testaorbit). Usa la misma cuenta de Google Play.
 2. Pide el enlace al desarrollador y acepta la prueba de cada app.
 3. Envía en privado la versión de Android, los pasos, el resultado esperado y lo que ocurrió. Oculta los datos personales de las capturas.
 
