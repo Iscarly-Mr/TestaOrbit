@@ -2,6 +2,8 @@
 
 **Android closed testing · Testes fechados · Pruebas cerradas**
 
+[Open TestaOrbit · Abrir o piloto · Abrir la app](https://testers.melhor.ia.br/)  |  [Google Groups](https://groups.google.com/g/testaorbit)
+
 [English](#english) · [Português](#português) · [Español](#español)
 
 ## English
