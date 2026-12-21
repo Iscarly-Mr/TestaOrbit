@@ -11,7 +11,7 @@
 We are forming our first Android testing groups. Bring an app you are building or help another developer reproduce a problem on a real device.
 
 1. [Join TestersOrbit](https://groups.google.com/g/testaorbit). Use the Google account you use on Google Play.
-2. Get the app’s opt-in link from its developer. Joining a group alone does not enroll you in a test.
+2. [Join the TestersOrbit closed test](https://play.google.com/apps/testing/br.ia.melhor.testers) with the same account, then [get TestersOrbit on Google Play](https://play.google.com/store/apps/details?id=br.ia.melhor.testers). Other apps require separate invitations.
 3. Try the requested flow. Send the developer the Android version, steps, expected result and what actually happened. Remove personal data from screenshots.
 
 **Developers** — [Email us](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20EN). Tell us which feature needs testing, your target Android versions and the languages you support. You can also ask about privately managed QA if you would like us to coordinate test sessions and collect feedback for you.
@@ -21,7 +21,7 @@ We are forming our first Android testing groups. Bring an app you are building o
 Estamos formando os primeiros grupos de testes Android. Participe com seu app ou ajude outro desenvolvedor a reproduzir um problema em um aparelho real.
 
 1. [Entre no TestersOrbit](https://groups.google.com/g/testaorbit). Use a mesma conta do Google Play.
-2. Peça o link de adesão ao desenvolvedor e aceite o teste de cada app.
+2. [Aceite o convite do TestersOrbit](https://play.google.com/apps/testing/br.ia.melhor.testers) com a mesma conta e [instale pelo Google Play](https://play.google.com/store/apps/details?id=br.ia.melhor.testers). Para testar outros apps, aceite o convite de cada um.
 3. Envie em privado a versão do Android, os passos, o resultado esperado e o que aconteceu. Oculte dados pessoais nas capturas.
 
 **Desenvolvedores** — [Fale conosco](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20PT). Informe a função que precisa testar, as versões do Android e os idiomas. Você também pode solicitar testes privados com coordenação das sessões e relatório de resultados.
@@ -31,7 +31,7 @@ Estamos formando os primeiros grupos de testes Android. Participe com seu app ou
 Estamos formando los primeros grupos de pruebas Android. Trae tu app o ayuda a otro desarrollador a reproducir un problema en un dispositivo real.
 
 1. [Únete a TestersOrbit](https://groups.google.com/g/testaorbit). Usa la misma cuenta de Google Play.
-2. Pide el enlace al desarrollador y acepta la prueba de cada app.
+2. [Acepta la invitación de TestersOrbit](https://play.google.com/apps/testing/br.ia.melhor.testers) con la misma cuenta e [instala la app desde Google Play](https://play.google.com/store/apps/details?id=br.ia.melhor.testers). Para probar otras apps, acepta la invitación de cada una.
 3. Envía en privado la versión de Android, los pasos, el resultado esperado y lo que ocurrió. Oculta los datos personales de las capturas.
 
 **Desarrolladores** — [Escríbenos](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20ES). Indica la función que quieres probar, las versiones de Android y los idiomas. También puedes solicitar pruebas privadas con coordinación de sesiones e informe de resultados.
@@ -41,7 +41,7 @@ Estamos formando los primeros grupos de pruebas Android. Trae tu app o ayuda a o
 Participez aux premiers groupes de test Android. Proposez votre application ou aidez une autre équipe à reproduire un problème sur un appareil réel.
 
 1. [Rejoignez le groupe TestersOrbit](https://groups.google.com/g/testaorbit) avec le compte que vous utilisez sur Google Play.
-2. Demandez le lien de participation au développeur. Acceptez séparément l’invitation de chaque application.
+2. [Acceptez l’invitation au test de TestersOrbit](https://play.google.com/apps/testing/br.ia.melhor.testers) avec ce même compte, puis [installez l’application sur Google Play](https://play.google.com/store/apps/details?id=br.ia.melhor.testers). Les autres applications ont chacune leur propre invitation.
 3. En privé, indiquez la version d’Android, les étapes, le résultat attendu et le résultat obtenu. Masquez les données personnelles sur les captures.
 
 **Développeurs** — [Écrivez-nous](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20FR). Précisez la fonctionnalité, les versions d’Android et les langues à tester. Vous pouvez également demander un test privé avec coordination des sessions et rapport.
@@ -51,7 +51,7 @@ Participez aux premiers groupes de test Android. Proposez votre application ou a
 हम Android ऐप के लिए शुरुआती टेस्ट ग्रुप बना रहे हैं। अपना ऐप लाएँ या किसी दूसरे डेवलपर की मदद करें और असली डिवाइस पर समस्या दोहराकर देखें।
 
 1. अपने Google Play खाते से [TestersOrbit ग्रुप से जुड़ें](https://groups.google.com/g/testaorbit)।
-2. डेवलपर से टेस्ट का लिंक माँगें और हर ऐप का निमंत्रण अलग से स्वीकार करें।
+2. उसी खाते से [TestersOrbit का निमंत्रण स्वीकार करें](https://play.google.com/apps/testing/br.ia.melhor.testers), फिर [Google Play से ऐप इंस्टॉल करें](https://play.google.com/store/apps/details?id=br.ia.melhor.testers)। हर दूसरे ऐप का निमंत्रण अलग से स्वीकार करना होगा।
 3. Android का वर्शन, अपने कदम, अपेक्षित नतीजा और असली नतीजा निजी तौर पर भेजें। स्क्रीनशॉट में निजी जानकारी छिपाएँ।
 
 **डेवलपर** — [हमें लिखें](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20HI)। बताएँ कि किस फ़ीचर, Android वर्शन और भाषा का टेस्ट चाहिए। हमारी टीम निजी टेस्ट की व्यवस्था करके रिपोर्ट भी दे सकती है।
