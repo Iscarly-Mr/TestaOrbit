@@ -31,6 +31,8 @@ We are forming our first Android testing groups. Bring an app you are building o
 
 **[Como conseguir testadores para seu app Android e receber respostas úteis](guides/como-conseguir-testadores-android.md)**
 
+[Quando começa o dia 1 de um teste com 16 pessoas em fusos diferentes? Como organizamos os prazos no Orbit, no TabNews.](https://www.tabnews.com.br/TestersOrbit/pitch-testersorbit-quando-comeca-o-dia-1-de-um-teste-com-16-pessoas-em-fusos-diferentes)
+
 [Conheça o TestersOrbit](https://testers.melhor.ia.br/pt/?utm_campaign=github) · [Copiar instruções para sua IA](https://testers.melhor.ia.br/pt/?utm_campaign=github#ai) · [Guia em Markdown](https://testers.melhor.ia.br/pt/guide.md)
 
 Estamos formando os primeiros grupos de testes Android. Participe com seu app ou ajude outro desenvolvedor a reproduzir um problema em um aparelho real.
