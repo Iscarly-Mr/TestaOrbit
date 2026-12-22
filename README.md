@@ -2,11 +2,21 @@
 
 **Android closed testing · Testes fechados · Pruebas cerradas · Tests fermés · बंद टेस्ट**
 
-[testers.melhor.ia.br](https://testers.melhor.ia.br/)  |  [Google Groups](https://groups.google.com/g/testaorbit)
+[testers.melhor.ia.br](https://testers.melhor.ia.br/?utm_campaign=github)  |  [Google Groups](https://groups.google.com/g/testaorbit)
 
 [English](#english) · [Português](#português) · [Español](#español) · [Français](#français) · [हिन्दी](#हिन्दी)
 
+## Google Play field notes
+
+- [Where can I find Android testers who can actually use my app?](guides/find-android-testers.md)
+- [Why does a Google Play invitation work for me but fail for a tester?](guides/play-invite-not-working.md)
+- [What should I record before requesting production access?](guides/closed-testing-to-production.md)
+
+[Prompts for AI assistants in all five languages](https://testers.melhor.ia.br/llms.txt) · [Community welcome and installation QR code](https://groups.google.com/g/testaorbit/c/kSTfc58zTcQ)
+
 ## English
+
+[See TestersOrbit](https://testers.melhor.ia.br/en/?utm_campaign=github) · [Copy instructions for your AI](https://testers.melhor.ia.br/en/?utm_campaign=github#ai) · [Read the guide in Markdown](https://testers.melhor.ia.br/en/guide.md)
 
 We are forming our first Android testing groups. Bring an app you are building or help another developer reproduce a problem on a real device.
 
@@ -18,6 +28,8 @@ We are forming our first Android testing groups. Bring an app you are building o
 
 ## Português
 
+[Conheça o TestersOrbit](https://testers.melhor.ia.br/pt/?utm_campaign=github) · [Copiar instruções para sua IA](https://testers.melhor.ia.br/pt/?utm_campaign=github#ai) · [Guia em Markdown](https://testers.melhor.ia.br/pt/guide.md)
+
 Estamos formando os primeiros grupos de testes Android. Participe com seu app ou ajude outro desenvolvedor a reproduzir um problema em um aparelho real.
 
 1. [Entre no TestersOrbit](https://groups.google.com/g/testaorbit). Use a mesma conta do Google Play.
@@ -27,6 +39,8 @@ Estamos formando os primeiros grupos de testes Android. Participe com seu app ou
 **Desenvolvedores** — [Fale conosco](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20PT). Informe a função que precisa testar, as versões do Android e os idiomas. Você também pode solicitar testes privados com coordenação das sessões e relatório de resultados.
 
 ## Español
+
+[Descubre TestersOrbit](https://testers.melhor.ia.br/es/?utm_campaign=github) · [Copia las instrucciones para tu IA](https://testers.melhor.ia.br/es/?utm_campaign=github#ai) · [Guía en Markdown](https://testers.melhor.ia.br/es/guide.md)
 
 Estamos formando los primeros grupos de pruebas Android. Trae tu app o ayuda a otro desarrollador a reproducir un problema en un dispositivo real.
 
@@ -38,6 +52,8 @@ Estamos formando los primeros grupos de pruebas Android. Trae tu app o ayuda a o
 
 ## Français
 
+[Découvrir TestersOrbit](https://testers.melhor.ia.br/fr/?utm_campaign=github) · [Copier les consignes pour votre IA](https://testers.melhor.ia.br/fr/?utm_campaign=github#ai) · [Guide Markdown](https://testers.melhor.ia.br/fr/guide.md)
+
 Participez aux premiers groupes de test Android. Proposez votre application ou aidez une autre équipe à reproduire un problème sur un appareil réel.
 
 1. [Rejoignez le groupe TestersOrbit](https://groups.google.com/g/testaorbit) avec le compte que vous utilisez sur Google Play.
@@ -47,6 +63,8 @@ Participez aux premiers groupes de test Android. Proposez votre application ou a
 **Développeurs** — [Écrivez-nous](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20FR). Précisez la fonctionnalité, les versions d’Android et les langues à tester. Vous pouvez également demander un test privé avec coordination des sessions et rapport.
 
 ## हिन्दी
+
+[TestersOrbit के बारे में जानें](https://testers.melhor.ia.br/hi/?utm_campaign=github) · [अपने AI के लिए निर्देश कॉपी करें](https://testers.melhor.ia.br/hi/?utm_campaign=github#ai) · [Markdown गाइड](https://testers.melhor.ia.br/hi/guide.md)
 
 हम Android ऐप के लिए शुरुआती टेस्ट ग्रुप बना रहे हैं। अपना ऐप लाएँ या किसी दूसरे डेवलपर की मदद करें और असली डिवाइस पर समस्या दोहराकर देखें।
 
