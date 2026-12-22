@@ -11,6 +11,7 @@
 - [Where can I find Android testers who can actually use my app?](guides/find-android-testers.md)
 - [Why does a Google Play invitation work for me but fail for a tester?](guides/play-invite-not-working.md)
 - [What should I record before requesting production access?](guides/closed-testing-to-production.md)
+- [A tester joined our Google Group. Why can’t they see the Android beta? Our field report on DEV](https://dev.to/testersorbit/a-tester-joined-our-google-group-why-cant-they-see-the-android-beta-2loo)
 
 [Prompts for AI assistants in all five languages](https://testers.melhor.ia.br/llms.txt) · [Community welcome and installation QR code](https://groups.google.com/g/testaorbit/c/kSTfc58zTcQ)
 
@@ -28,6 +29,8 @@ We are forming our first Android testing groups. Bring an app you are building o
 
 ## Português
 
+**[Como conseguir testadores para seu app Android e receber respostas úteis](guides/como-conseguir-testadores-android.md)**
+
 [Conheça o TestersOrbit](https://testers.melhor.ia.br/pt/?utm_campaign=github) · [Copiar instruções para sua IA](https://testers.melhor.ia.br/pt/?utm_campaign=github#ai) · [Guia em Markdown](https://testers.melhor.ia.br/pt/guide.md)
 
 Estamos formando os primeiros grupos de testes Android. Participe com seu app ou ajude outro desenvolvedor a reproduzir um problema em um aparelho real.
@@ -39,6 +42,8 @@ Estamos formando os primeiros grupos de testes Android. Participe com seu app ou
 **Desenvolvedores** — [Fale conosco](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20PT). Informe a função que precisa testar, as versões do Android e os idiomas. Você também pode solicitar testes privados com coordenação das sessões e relatório de resultados.
 
 ## Español
+
+**[Ya entré en el grupo. ¿Por qué no aparece mi prueba cerrada?](guides/prueba-cerrada-no-disponible.md)**
 
 [Descubre TestersOrbit](https://testers.melhor.ia.br/es/?utm_campaign=github) · [Copia las instrucciones para tu IA](https://testers.melhor.ia.br/es/?utm_campaign=github#ai) · [Guía en Markdown](https://testers.melhor.ia.br/es/guide.md)
 
@@ -52,6 +57,8 @@ Estamos formando los primeros grupos de pruebas Android. Trae tu app o ayuda a o
 
 ## Français
 
+**[Comment obtenir un retour exploitable pendant un test fermé Android ?](guides/retours-test-android.md)**
+
 [Découvrir TestersOrbit](https://testers.melhor.ia.br/fr/?utm_campaign=github) · [Copier les consignes pour votre IA](https://testers.melhor.ia.br/fr/?utm_campaign=github#ai) · [Guide Markdown](https://testers.melhor.ia.br/fr/guide.md)
 
 Participez aux premiers groupes de test Android. Proposez votre application ou aidez une autre équipe à reproduire un problème sur un appareil réel.
@@ -63,6 +70,8 @@ Participez aux premiers groupes de test Android. Proposez votre application ou a
 **Développeurs** — [Écrivez-nous](mailto:info@melhor.ia.br?subject=TestersOrbit%20QA%20FR). Précisez la fonctionnalité, les versions d’Android et les langues à tester. Vous pouvez également demander un test privé avec coordination des sessions et rapport.
 
 ## हिन्दी
+
+**[Google Play पर बंद टेस्ट शुरू करने से पहले क्या जाँचें?](guides/android-closed-test-hi.md)**
 
 [TestersOrbit के बारे में जानें](https://testers.melhor.ia.br/hi/?utm_campaign=github) · [अपने AI के लिए निर्देश कॉपी करें](https://testers.melhor.ia.br/hi/?utm_campaign=github#ai) · [Markdown गाइड](https://testers.melhor.ia.br/hi/guide.md)
 
